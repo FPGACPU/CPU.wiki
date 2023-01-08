@@ -43,6 +43,7 @@ Translates the input instructution to its corresponding microinstructions.
 * **ccp**: set to 0 _program counter_
 * **era**: _Address register_ input open
 * **pac**: _ALU_ operation
+
 * **sum**: _ALU_ operation 
 * **tra2**: _ALU_ operation
 * **dec1**: _ALU_ operation
@@ -52,10 +53,12 @@ Translates the input instructution to its corresponding microinstructions.
 * **sri**: Instruction's _Data field_ output open
 * **scp**: _Program counter_ output open 
 
+The sequencer is a **Finite State Machine** (FSM) composed of 4 states:
+* **I0** (Instruction 0): Read next instruction in memory.
+* **I1** (Instruction 1): Performs the instruction and prepares the next instruction on data-less instructions. Prepares the data on if necessary.
+* **O0** (Operation 0): Performs the operation the instruction demands.
+* **O1** (Operation 1): Prepares the next instruction.
 
-
-
- 
 
 
 
