@@ -60,5 +60,6 @@ The sequencer is a **Finite State Machine** (FSM) composed of 4 states:
 * **O1** (Operation 1): Prepares the next instruction.
 
 
+<img src ="https://user-images.githubusercontent.com/121232471/211198043-487275f3-e058-44af-baed-d8e9daf50a1b.png" alt="drawing" width="200"/>
 
 
