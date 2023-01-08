@@ -8,6 +8,10 @@ Simplez follows a Von Neumann computer architecture:
 <img src ="https://user-images.githubusercontent.com/121232471/211202466-392ec4fb-a4aa-40e6-b754-808d0ff4bb34.png" alt="drawing" width="600"/>
 
 The processor can only execute one instruction at a time.
+
+***
+
+## Processor components
 The main components of the processor are:
 
 ### Registers
