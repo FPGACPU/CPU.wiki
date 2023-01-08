@@ -1,6 +1,5 @@
 This is the project check list:
 - [ ] **Sequencer**
-  - [ ] 
 - [ ] **Registers**
   - [ ] Register prototypes
      - [x] Synchronous registers
