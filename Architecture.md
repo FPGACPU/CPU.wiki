@@ -80,6 +80,8 @@ The sequencer is a **Finite State Machine** (FSM) composed of 4 states:
 
 <img src ="https://user-images.githubusercontent.com/121232471/211198043-487275f3-e058-44af-baed-d8e9daf50a1b.png" alt="drawing" width="200"/>
 
-
+### Main memory
+The simplez processor's memory is entirely **_synchronous_ Random Access Memory** (RAM).
+It lacks **caches** or **Read Only Memory** (ROM). _Synchronous_ memory simplifies the entire process of reading/writing data, despite its physical limitations.
 
 
