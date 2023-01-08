@@ -1,31 +1,33 @@
-Simplez follows a Von Neumann computer arquitecture:
-* Shared ****Memory**** between _data_ and _intructions_
-* Shared ****Data bus**** between _data_ and _instructions_
-* ****Processing unit**** with an ****Arithmetic logic unit**** and ****internal registers****
-* ****Control unit**** with a ****program counter**** and one ****intruction register****
+Simplez follows a Von Neumann computer architecture:
+* Shared **Memory** between _data_ and _intructions_
+* Shared **Data bus** between _data_ and _instructions_
+* **Processing unit** with an **Arithmetic logic unit** (ALU) and **internal register**
+* **Control unit** with a **program counter** and one **intruction register**
 * Simple _input/output_ mechanisms
 
 The processor can only execute one instruction at a time.
 The main components of the processor are:
 
 ### Arithmetic Logic Unit (ALU)
-Performs all operations ****asynchronously**** involving _data_.
+Performs all operations **asynchronously** involving _data_.
 
-**Inputs** _operand 1_, _operand 2_ and the microinstructions mentioned ahead.
+**Inputs**: _Operand 1_, _operand 2_ and the microinstructions mentioned ahead.
 
-**Outputs**: operation _output_.
+**Outputs**: Operation _output_ and the _Z bit_.
 
 Available operations:
-* ****pac****: set to cero output
-* ****sum****: adds input operands
-* ****tra2****: transfers _operand 2_ to the _output_
-* ****dec1****: subtracts 1 the _operand 1_
+* **pac**: Set the output to zero, ignore operands.
+* **sum**: Sets the output to the input operands added together.
+* **tra2**: Transfers _operand 2_ to the _output_, ignores _operand 1_.
+* **dec1**: Subtracts 1 from the _operand 1_, ignores _operand 2_.
 
-### Secuencer
-Translates the input instructution to its corresponding microinstructions.
+The Z bit is set to 1 only if the output is zero.
+
+### Sequencer
+Translates the input instruction to its corresponding microinstructions.
 
 **Inputs** :
- Instruction's _Operation field_, _clock_ and _Z bit_.
+The instruction register's _Operation field_, the _clock_ and the _Z bit_ from the ALU.
 
 **Outputs**: 
 * **eac**: _Accumulator_ input open
