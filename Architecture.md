@@ -5,6 +5,8 @@ Simplez follows a Von Neumann computer architecture:
 * **Control unit** with a **program counter** and one **intruction register**
 * Simple _input/output_ mechanisms
 
+<img src ="https://user-images.githubusercontent.com/121232471/211202466-392ec4fb-a4aa-40e6-b754-808d0ff4bb34.png" alt="drawing" width="600"/>
+
 The processor can only execute one instruction at a time.
 The main components of the processor are:
 
@@ -40,7 +42,8 @@ Available operations:
 
 The Z bit is set to 1 only if the output is zero.
 
-<img src ="https://user-images.githubusercontent.com/121232471/211201339-68c24ee3-8020-475e-9ddc-2810bd5f605a.png" alt="drawing" width="200"/>
+<img src ="https://user-images.githubusercontent.com/121232471/211202506-adc40771-d904-46d5-8dbe-7ffd747d6402.png" alt="drawing" width="300"/>
+
 
 ### Sequencer
 Translates the input instruction to its corresponding microinstructions.
