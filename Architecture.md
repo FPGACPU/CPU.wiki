@@ -8,6 +8,23 @@ Simplez follows a Von Neumann computer architecture:
 The processor can only execute one instruction at a time.
 The main components of the processor are:
 
+### Registers
+_Registers_ are used all throughout the processor. Their main function is to store information temporarily outside of the main **memory**. The black box model of a register can be defined as: 
+
+**Inputs** 
+* **data**: _Array_ being stored
+* **ld**: Enable data input
+* **clk**: Clock signal (Not present in _asynchronous registers_)
+* **clr**: Clears _array_ stored (Ignores _clk_) 
+
+**Outputs**: 
+* **out**: Outputs the array being stored 
+
+The three main types used in the processor are as follows:
+* **Ansynchronous registers**: Stores data whenever _ld_ is active
+* **Synchronous registers**: Stores data on a _falling edge_ if _ld_ is active
+* **Incrementable registers**: A synchronous register able to increment its value _synchronously_
+
 ### Arithmetic Logic Unit (ALU)
 Performs all operations **asynchronously** involving _data_.
 
@@ -23,19 +40,23 @@ Available operations:
 
 The Z bit is set to 1 only if the output is zero.
 
+<img src ="https://user-images.githubusercontent.com/121232471/211201339-68c24ee3-8020-475e-9ddc-2810bd5f605a.png" alt="drawing" width="200"/>
+
 ### Sequencer
 Translates the input instruction to its corresponding microinstructions.
 
 **Inputs** :
-The instruction register's _Operation field_, the _clock_ and the _Z bit_ from the ALU.
+* **CO**: Instruction register's _Operation field_
+* **clk**: Clock signal
+* **_Z bit_**: Active if _Acc_ is 0 
 
 **Outputs**: 
-* **eac**: _Accumulator_ input open
-* **eri**: _Instruction register_ input open
+* **eac**: _Accumulator_ input enable
+* **eri**: _Instruction register_ input enable
 * **incp**: Increment _program counter_
-* **ecp**: _Program counter_ input open
-* **ccp**: set to 0 _program counter_
-* **era**: _Address register_ input open
+* **ecp**: _Program counter_ input enable
+* **ccp**: Set to 0 _program counter_
+* **era**: _Address register_ input enable
 * **pac**: _ALU_ operation
 
 * **sum**: _ALU_ operation 
@@ -43,9 +64,9 @@ The instruction register's _Operation field_, the _clock_ and the _Z bit_ from t
 * **dec1**: _ALU_ operation
 * **lec**: Read _memory_ or _input port_
 * **esc**: Write in _memory_ or _output port_
-* **sac**: _Acc_ output open
-* **sri**: Instruction's _Data field_ output open
-* **scp**: _Program counter_ output open 
+* **sac**: _Acc_ output enable
+* **sri**: Instruction's _Data field_ output enable
+* **scp**: _Program counter_ output enable
 
 The sequencer is a **Finite State Machine** (FSM) composed of 4 states:
 * **I0** (Instruction 0): Read next instruction in memory.
@@ -55,5 +76,7 @@ The sequencer is a **Finite State Machine** (FSM) composed of 4 states:
 
 
 <img src ="https://user-images.githubusercontent.com/121232471/211198043-487275f3-e058-44af-baed-d8e9daf50a1b.png" alt="drawing" width="200"/>
+
+
 
 
