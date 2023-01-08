@@ -7,7 +7,15 @@ Simplez follows a Von Neumann computer architecture:
 
 <img src ="https://user-images.githubusercontent.com/121232471/211202466-392ec4fb-a4aa-40e6-b754-808d0ff4bb34.png" alt="drawing" width="600"/>
 
+>CPU internal structure
+
+
 The processor can only execute one instruction at a time.
+
+<img src ="https://user-images.githubusercontent.com/121232471/211220807-ff5c5d8c-bb97-4524-9ae4-86b356bc2e1b.png" alt="drawing" width="800"/>
+
+> Example of complete structure by Obijuan
+
 
 ***
 
