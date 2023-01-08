@@ -1,4 +1,3 @@
-## Instructions 
 ### Overview
 **Simplez** has considerably small and simple set of instructions (8 instructions in total). **Words** are 12 bits long. All instructions have **word** length and are divided into 2 parts:
 * **Opcode** (CO): Operation code (_ST_, _LD_, _ADD_, etc)
