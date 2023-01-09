@@ -3,7 +3,7 @@ This is the project check list:
 - [ ] **Registers**
   - [ ] Register prototypes
      - [x] Synchronous registers
-     - [ ] Asynchronous registers
+     - [x] Asynchronous registers
      - [ ] Incrementable registers
   - [ ] Actual registers
      - [ ] **RI** Instruction register
