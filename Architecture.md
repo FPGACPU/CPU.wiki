@@ -96,4 +96,6 @@ The sequencer is a **Finite State Machine** (FSM) composed of 4 states:
 The simplez processor's memory is entirely **_synchronous_ Random Access Memory** (RAM).
 It lacks **caches** or **Read Only Memory** (ROM). _Synchronous_ memory simplifies the entire process of reading/writing data, despite its physical limitations.
 
+### Clock module
+The clock module is responsible for transforming the _base clock signal_ to the processor's demands. It also has a _trace mode_ used for debugging.
 
