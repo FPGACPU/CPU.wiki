@@ -12,13 +12,17 @@ This is the project check list:
      - [ ] **CP** Program counter
      - [ ] **Z** Z bit
 - [x] **ALU**
+- [ ] **CLK** Module
+
 - [ ] **Connections**
   - [ ] Internal connections (CPU Black box model)
   - [ ] External connections (Memory systems and peripherals)
+     - [ ] **Acc** display
      - [ ] **RAM**
      - [ ] 7 segment display
      - [ ] Buttons and switches
      - [ ] **VGA**
+
 
 - [ ] **Test bench generic prototype** (all-purpose test bench to streamline simulation process)
 
