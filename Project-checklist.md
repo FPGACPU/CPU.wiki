@@ -1,10 +1,10 @@
 This is the project check list:
-- [ ] **Sequencer**
+- [x] **Sequencer**
 - [ ] **Registers**
-  - [ ] Register prototypes
+  - [x] Register prototypes
      - [x] Synchronous registers
      - [x] Asynchronous registers
-     - [ ] Incrementable registers
+     - [x] Incrementable registers
   - [ ] Actual registers
      - [ ] **RI** Instruction register
      - [ ] **RA** Address register
@@ -13,6 +13,7 @@ This is the project check list:
      - [ ] **Z** Z bit
 - [x] **ALU**
 - [ ] **CLK** Module
+- [x] Tristate
 
 - [ ] **Connections**
   - [ ] Internal connections (CPU Black box model)
