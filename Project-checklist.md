@@ -12,12 +12,12 @@ This is the project check list:
      - [ ] **CP** Program counter
      - [ ] **Z** Z bit
 - [x] **ALU**
-- [ ] **CLK** Module
 - [x] Tristate
 
 - [ ] **Connections**
   - [ ] Internal connections (CPU Black box model)
   - [ ] External connections (Memory systems and peripherals)
+     - [ ] **CLK** Module
      - [ ] **Acc** display
      - [ ] **RAM**
      - [ ] 7 segment display
