@@ -1,16 +1,16 @@
 This is the project check list:
 - [x] **Sequencer**
-- [ ] **Registers**
+- [x] **Registers**
   - [x] Register prototypes
      - [x] Synchronous registers
      - [x] Asynchronous registers
      - [x] Incrementable registers
-  - [ ] Actual registers
-     - [ ] **RI** Instruction register
-     - [ ] **RA** Address register
-     - [ ] **Acc** Accumulator register
-     - [ ] **CP** Program counter
-     - [ ] **Z** Z bit
+  - [x] Actual registers
+     - [x] **RI** Instruction register
+     - [x] **RA** Address register
+     - [x] **Acc** Accumulator register
+     - [x] **CP** Program counter
+     - [x] **Z** Z bit
 - [x] **ALU**
 - [x] Tristate
 
